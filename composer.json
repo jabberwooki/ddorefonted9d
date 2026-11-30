@@ -84,7 +84,7 @@
         "drupal/draggableviews": "^2.0",
         "drupal/ds": "^3.12",
         "drupal/field_group": "^4.0",
-        "drupal/geofield": "^1.31",
+        "drupal/geofield": "^10.3",
         "drupal/geofield_map": "^11.1",
         "drupal/image_widget_crop": "^3.0",
         "drupal/imce": "^3.0",
@@ -120,6 +120,10 @@
         "npm-asset/iframe-resizer--parent": "^5.5",
         "npm-asset/slick-carousel": "^1.8",
         "oomphinc/composer-installers-extender": "^2.0"
+    },
+    "scripts": {
+        "post-install-cmd": ["rm -f web/core/install.php"],
+        "post-update-cmd": ["rm -f web/core/install.php"]
     },
     "conflict": {
         "drupal/drupal": "*"
