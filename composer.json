@@ -191,6 +191,10 @@
         },
         "enable-patching": true,
         "patches": {
+            "drupal/ckeditor5_plugin_pack": {
+                "3645798: CKEditor 5 fails to load on Drupal 11.5":
+                "patches/ckeditor5_plugin_pack/58.diff"
+            }
         }
     }
 }
