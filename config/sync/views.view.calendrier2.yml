@@ -404,6 +404,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -422,10 +424,10 @@ display:
           grouping: {  }
           row_class: ''
           default_row_class: true
-          calendar_display_rows: 0
           calendar_fields:
             field_dates: field_dates
-          calendar_weekday_start: '1'
+          calendar_display_rows: false
+          calendar_weekday_start: true
           calendar_timestamp: 'this month'
       row:
         type: fields

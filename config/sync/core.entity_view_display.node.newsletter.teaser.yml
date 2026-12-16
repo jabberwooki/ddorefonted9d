@@ -15,7 +15,7 @@ dependencies:
     - ds
     - file
     - link
-    - text
+    - text_with_summary
     - user
 third_party_settings:
   ds:

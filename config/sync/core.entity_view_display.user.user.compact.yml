@@ -38,6 +38,7 @@ bundle: user
 mode: compact
 content: {  }
 hidden:
+  created: true
   field_classement: true
   field_description: true
   field_photo: true

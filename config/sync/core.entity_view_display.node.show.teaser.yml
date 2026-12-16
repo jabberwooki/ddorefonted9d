@@ -54,7 +54,7 @@ dependencies:
     - ds
     - link
     - term_reference_tree
-    - text
+    - text_with_summary
     - user
 third_party_settings:
   ds:

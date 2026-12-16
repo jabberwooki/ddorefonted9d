@@ -18,7 +18,7 @@ dependencies:
     - link
     - media_library
     - path
-    - text
+    - text_with_summary
 id: node.structure.default
 targetEntityType: node
 bundle: structure
@@ -72,7 +72,7 @@ content:
       media_types: {  }
     third_party_settings:
       media_library_edit:
-        show_edit: '1'
+        show_edit: true
   field_shows:
     type: entity_reference_autocomplete
     weight: 10

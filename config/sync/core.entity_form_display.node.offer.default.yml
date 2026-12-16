@@ -11,7 +11,7 @@ dependencies:
   module:
     - link
     - path
-    - text
+    - text_with_summary
 id: node.offer.default
 targetEntityType: node
 bundle: offer

@@ -50,6 +50,7 @@ bundle: user
 mode: renting_contact
 content: {  }
 hidden:
+  created: true
   field_classement: true
   field_description: true
   field_photo: true

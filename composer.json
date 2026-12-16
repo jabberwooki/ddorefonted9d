@@ -68,10 +68,10 @@
     ],
     "require": {
         "bower-asset/slick-lightbox": "^0.2.12",
-        "composer/installers": "^1.9",
+        "composer/installers": "^2.0",
         "cweagans/composer-patches": "^1.7",
         "drupal/admin_toolbar": "^3.0",
-        "drupal/better_exposed_filters": "^7.0",
+        "drupal/better_exposed_filters": "^8.0",
         "drupal/bootstrap_barrio": "^5.5",
         "drupal/calendar_view": "^2.1",
         "drupal/cer": "^5.0@beta",

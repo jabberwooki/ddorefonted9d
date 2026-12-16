@@ -32,6 +32,7 @@ dependencies:
     - path
     - term_reference_tree
     - text
+    - text_with_summary
 third_party_settings:
   field_group:
     group_webpush_topics:
@@ -93,7 +94,7 @@ content:
       media_types: {  }
     third_party_settings:
       media_library_edit:
-        show_edit: '1'
+        show_edit: true
   field_currently:
     type: boolean_checkbox
     weight: 5
@@ -164,7 +165,7 @@ content:
       media_types: {  }
     third_party_settings:
       media_library_edit:
-        show_edit: '1'
+        show_edit: true
   field_slideshow:
     type: boolean_checkbox
     weight: 6

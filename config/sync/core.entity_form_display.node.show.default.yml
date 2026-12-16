@@ -57,6 +57,7 @@ dependencies:
     - path
     - term_reference_tree
     - text
+    - text_with_summary
 third_party_settings:
   field_group:
     group_internal_links:
@@ -309,7 +310,7 @@ content:
       media_types: {  }
     third_party_settings:
       media_library_edit:
-        show_edit: '1'
+        show_edit: true
   field_media_thumbnail:
     type: media_library_widget
     weight: 16
@@ -318,7 +319,7 @@ content:
       media_types: {  }
     third_party_settings:
       media_library_edit:
-        show_edit: '1'
+        show_edit: true
   field_metatags:
     type: metatag_firehose
     weight: 47

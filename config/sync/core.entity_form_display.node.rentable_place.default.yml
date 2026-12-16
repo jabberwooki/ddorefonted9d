@@ -12,7 +12,7 @@ dependencies:
     - media_library
     - media_library_edit
     - path
-    - text
+    - text_with_summary
 id: node.rentable_place.default
 targetEntityType: node
 bundle: rentable_place
@@ -59,7 +59,7 @@ content:
       media_types: {  }
     third_party_settings:
       media_library_edit:
-        show_edit: '1'
+        show_edit: true
   langcode:
     type: language_select
     weight: 1

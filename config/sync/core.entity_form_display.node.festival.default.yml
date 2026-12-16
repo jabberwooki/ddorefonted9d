@@ -31,6 +31,7 @@ dependencies:
     - metatag
     - path
     - text
+    - text_with_summary
 third_party_settings:
   field_group:
     group_technical_fields:
@@ -53,7 +54,6 @@ third_party_settings:
         description: ''
         required_fields: true
         weight: 0
-        formatter: closed
 id: node.festival.default
 targetEntityType: node
 bundle: festival
@@ -176,7 +176,7 @@ content:
       media_types: {  }
     third_party_settings:
       media_library_edit:
-        show_edit: '1'
+        show_edit: true
   field_season:
     type: string_textfield
     weight: 3
@@ -203,7 +203,7 @@ content:
       media_types: {  }
     third_party_settings:
       media_library_edit:
-        show_edit: '1'
+        show_edit: true
   field_sounds:
     type: media_library_widget
     weight: 11

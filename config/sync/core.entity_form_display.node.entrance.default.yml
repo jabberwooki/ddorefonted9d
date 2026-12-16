@@ -9,7 +9,7 @@ dependencies:
   module:
     - geofield_map
     - path
-    - text
+    - text_with_summary
 id: node.entrance.default
 targetEntityType: node
 bundle: entrance
