@@ -1,0 +1,16 @@
+diff --git a/draggableviews.module b/draggableviews.module
+index 4395086..7250e2f 100644
+--- a/draggableviews.module
++++ b/draggableviews.module
+@@ -132,6 +132,11 @@ function draggableviews_preprocess_views_view_table(&$variables) {
+     $row['attributes']->addClass('draggable');
+   }
+   unset($row);
++
++  $id = $variables['attributes']['id'] ?? NULL;
++  if (is_string($id) && str_starts_with($id, 'draggableviews-table-')) {
++    $variables['attributes']['data-drupal-tabledrag'] = $id;
++  }
+ }
+ 
+ /**

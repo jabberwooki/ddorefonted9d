@@ -194,6 +194,10 @@
             "drupal/ckeditor5_plugin_pack": {
                 "3645798: CKEditor 5 fails to load on Drupal 11.5":
                 "patches/ckeditor5_plugin_pack/58.diff"
+            },
+            "drupal/draggableviews": {
+                "3634226: Drupal 11.5 compatibility":
+                "patches/draggableviews/3634226.patch"
             }
         }
     }
